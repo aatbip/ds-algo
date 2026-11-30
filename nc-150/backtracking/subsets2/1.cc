@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <iostream>
 #include <vector>
 using namespace std;
 
@@ -23,3 +24,15 @@ public:
     return res;
   }
 };
+
+int main(void) {
+  Solution s;
+  std::vector<int> nums = {1, 2, 2};
+  std::vector<std::vector<int>> res = s.subsets2(nums);
+  for (int i = 0; i < res.size(); i++) {
+    for (int j = 0; j < res[i].size(); j++) {
+      cout << res[i][j] << " ";
+    }
+    cout << "\n";
+  }
+}
